@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "platform": "windows",
+  "kind": "windows",
+  "manifestSha256": "9b7179eedf621a638d4bacd3209717d3e83a32d054c9ec2b886898e0fa40a85a",
+  "commit": "5437cdfa599be42f7e6e68ffe07116649dc64014",
+  "repo": "Frozen-Software-LLC/ticketmane",
+  "ref": "refs/heads/main",
+  "runId": "46703822443",
+  "runAttempt": "1",
+  "tag": "windows-v0.1.94-5437cdf",
+  "version": "0.1.94",
+  "buildNumber": null,
+  "sourceCommit": "5437cdfa599be42f7e6e68ffe07116649dc64014",
+  "createdAt": "2026-12-01T17:35:51.818Z",
+  "artifacts": {
+    "LobsterMane-0.1.94-win-x64-setup-unsigned.exe": {
+      "sha256": "d4d3bb7d2f37513d20be4362d12660791fd8dd1c794c87900632cba4b3ac5311",
+      "bytes": 110892179
+    },
+    "LobsterMane-0.1.94-win-x64-unsigned.zip": {
+      "sha256": "58d0f7611b04d7d0b7c9f8095a6a317ac36a547c4466c8d98324bc77bfa6c4a6",
+      "bytes": 153313922
+    }
+  },
+  "manifest": "ewogICJ2IjogMSwKICAicGxhdGZvcm0iOiAid2luZG93cyIsCiAgImtpbmQiOiAibG9ic3Rlcm1hbmUtd2luZG93cy1yZWxlYXNlIiwKICAicmVwbyI6ICJGcm96ZW4tU29mdHdhcmUtTExDL3RpY2tldG1hbmUiLAogICJyZWYiOiAicmVmcy9oZWFkcy9tYWluIiwKICAiY29tbWl0IjogIjU0MzdjZGZhNTk5YmU0MmY3ZTZlNjhmZmUwNzExNjY0OWRjNjQwMTQiLAogICJjcmVhdGVkQXQiOiAiMjAyNi0xMi0wMVQxNzozNTo1MS44MThaIiwKICAid29ya2Zsb3ciOiB7CiAgICAicGF0aCI6ICIuZ2l0aHViL3dvcmtmbG93cy9kZXNrdG9wLXdpbmRvd3MtcmVsZWFzZS55bWwiLAogICAgInJ1bklkIjogIjQ2NzAzODIyNDQzIiwKICAgICJydW5BdHRlbXB0IjogIjEiLAogICAgImV2ZW50IjogInB1c2giCiAgfSwKICAidGFnIjogIndpbmRvd3MtdjAuMS45NC01NDM3Y2RmIiwKICAiYXBwIjogewogICAgIm5hbWUiOiAiTG9ic3Rlck1hbmUgZm9yIFdpbmRvd3MiLAogICAgImJ1bmRsZUlkIjogImNvbS5jYXJjcmFmdHoubG9ic3Rlcm1hbmUuZGVza3RvcCIsCiAgICAidmVyc2lvbiI6ICIwLjEuOTQiLAogICAgImJ1aWxkTnVtYmVyIjogbnVsbAogIH0sCiAgInNvdXJjZSI6IHsKICAgICJjb21taXQiOiAiNTQzN2NkZmE1OTliZTQyZjdlNmU2OGZmZTA3MTE2NjQ5ZGM2NDAxNCIsCiAgICAib25NYWluIjogdHJ1ZSwKICAgICJidWlsZGVyIjogImdpdGh1Yi1hY3Rpb25zIiwKICAgICJidWlsZGVyUmVmIjogImFjdGlvbnMtcnVuOjQ2NzAzODIyNDQzIiwKICAgICJmaW5nZXJwcmludCI6IG51bGwKICB9LAogICJzaWduaW5nIjogewogICAgImRpc3RyaWJ1dGlvbiI6ICJ1bnNpZ25lZCIsCiAgICAibm90YXJpemVkIjogZmFsc2UKICB9LAogICJhcnRpZmFjdHMiOiB7CiAgICAiTG9ic3Rlck1hbmUtMC4xLjk0LXdpbi14NjQtc2V0dXAtdW5zaWduZWQuZXhlIjogewogICAgICAic2hhMjU2IjogImQ0ZDNiYjdkMmYzNzUxM2QyMGJlNDM2MmQxMjY2MDc5MWZkOGRkMWM3OTRjODc5MDA2MzJjYmE0YjNhYzUzMTEiLAogICAgICAiYnl0ZXMiOiAxMTA4OTIxNzkKICAgIH0sCiAgICAiTG9ic3Rlck1hbmUtMC4xLjk0LXdpbi14NjQtdW5zaWduZWQuemlwIjogewogICAgICAic2hhMjU2IjogIjU4ZDBmNzYxMWIwNGQ3ZDBiN2M5ZjgwOTVhNmEzMTdhYzM2YTU0N2M0NDY2YzhkOTgzMjRiYzc3YmZhNmM0YTYiLAogICAgICAiYnl0ZXMiOiAxNTMzMTM5MjIKICAgIH0KICB9LAogICJjb250ZW50cyI6IHt9Cn0K",
+  "signature": {
+    "v": 1,
+    "manifestSha256": "9b7179eedf621a638d4bacd3209717d3e83a32d054c9ec2b886898e0fa40a85a",
+    "keyId": "3da5 e028 b42e e390",
+    "sig": "Gly_cuT8bRkfb3vhk4_-QboEulqB3KyfalaaWJ7jA2KtsAKcCiMYB5SQRsi6ALOZ-6uxrp8A6Yz3wQ4jOXs-Ag"
+  }
+}
