@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "platform": "android",
+  "kind": "android",
+  "manifestSha256": "dafd41e3e89eaa2d0909a88a9d8512bd80e487362af96ba7a64acdf435fadcee",
+  "commit": "83b1aee0563a8d22f02a1a5c1886c5b1f4e9a9e0",
+  "repo": "Frozen-Software-LLC/ticketmane",
+  "ref": "refs/heads/main",
+  "runId": "47263188370",
+  "runAttempt": "1",
+  "tag": "android-v1.0.2-29939274",
+  "version": "1.0.2",
+  "buildNumber": "29939274",
+  "sourceCommit": "83b1aee0563a8d22f02a1a5c1886c5b1f4e9a9e0",
+  "createdAt": "2026-12-04T04:00:03.572Z",
+  "artifacts": {
+    "LobsterMane-1.0.2-29939274.apk": {
+      "sha256": "120c177d67c460c94786d160d5707b1f612875f3a480d96b259225c20a709c37",
+      "bytes": 121031496
+    }
+  },
+  "manifest": "ewogICJ2IjogMSwKICAicGxhdGZvcm0iOiAiYW5kcm9pZCIsCiAgImtpbmQiOiAibG9ic3Rlcm1hbmUtYW5kcm9pZC1yZWxlYXNlIiwKICAicmVwbyI6ICJGcm96ZW4tU29mdHdhcmUtTExDL3RpY2tldG1hbmUiLAogICJyZWYiOiAicmVmcy9oZWFkcy9tYWluIiwKICAiY29tbWl0IjogIjgzYjFhZWUwNTYzYThkMjJmMDJhMWE1YzE4ODZjNWIxZjRlOWE5ZTAiLAogICJjcmVhdGVkQXQiOiAiMjAyNi0xMi0wNFQwNDowMDowMy41NzJaIiwKICAid29ya2Zsb3ciOiB7CiAgICAicGF0aCI6ICIuZ2l0aHViL3dvcmtmbG93cy9hbmRyb2lkLXJlbGVhc2UueW1sIiwKICAgICJydW5JZCI6ICI0NzI2MzE4ODM3MCIsCiAgICAicnVuQXR0ZW1wdCI6ICIxIiwKICAgICJldmVudCI6ICJ3b3JrZmxvd19kaXNwYXRjaCIKICB9LAogICJ0YWciOiAiYW5kcm9pZC12MS4wLjItMjk5MzkyNzQiLAogICJhcHAiOiB7CiAgICAibmFtZSI6ICJMb2JzdGVyTWFuZSBmb3IgQW5kcm9pZCIsCiAgICAiYnVuZGxlSWQiOiAiY29tLmNhcmNyYWZ0ei5sb2JzdGVybWFuZSIsCiAgICAidmVyc2lvbiI6ICIxLjAuMiIsCiAgICAiYnVpbGROdW1iZXIiOiAiMjk5MzkyNzQiCiAgfSwKICAic291cmNlIjogewogICAgImNvbW1pdCI6ICI4M2IxYWVlMDU2M2E4ZDIyZjAyYTFhNWMxODg2YzViMWY0ZTlhOWUwIiwKICAgICJvbk1haW4iOiB0cnVlLAogICAgImJ1aWxkZXIiOiAicmV2eWwiLAogICAgImJ1aWxkZXJSZWYiOiAiNzZhOGRiMWMtODY4ZC00ZDY1LThlOGEtMDM2Y2FhMmIyZmFmIiwKICAgICJmaW5nZXJwcmludCI6ICIxODBlYjAxOTc4NmNjNmE1ZTRiZWVkYzU1YjI5NzJmNDY3M2JjY2EyZGU4NzIzNDhmYjg4ZmQ5NDJhZjE3ZGY1IgogIH0sCiAgInNpZ25pbmciOiB7CiAgICAiZGlzdHJpYnV0aW9uIjogImFuZHJvaWQtcmVsZWFzZSIsCiAgICAibm90YXJpemVkIjogZmFsc2UKICB9LAogICJhcnRpZmFjdHMiOiB7CiAgICAiTG9ic3Rlck1hbmUtMS4wLjItMjk5MzkyNzQuYXBrIjogewogICAgICAic2hhMjU2IjogIjEyMGMxNzdkNjdjNDYwYzk0Nzg2ZDE2MGQ1NzA3YjFmNjEyODc1ZjNhNDgwZDk2YjI1OTIyNWMyMGE3MDljMzciLAogICAgICAiYnl0ZXMiOiAxMjEwMzE0OTYKICAgIH0KICB9LAogICJjb250ZW50cyI6IHsKICAgICIvYXNzZXRzL2luZGV4LmFuZHJvaWQuYnVuZGxlIjogIjQ1YzVkODg5MzZkYTliYWI0YzE4NWEzYTYzMjJiNGE5YTIzOTAwMGU0Mzg2ZGZlN2FiZTRjOWYzODAwNGNiYTkiCiAgfQp9Cg==",
+  "signature": {
+    "v": 1,
+    "manifestSha256": "dafd41e3e89eaa2d0909a88a9d8512bd80e487362af96ba7a64acdf435fadcee",
+    "keyId": "3da5 e028 b42e e390",
+    "sig": "lnxCGm063eFHoQodoI_UGkz8IKo1Hm8nbOsn0rlJbHYmjouYwsPCbb0Pbd_XkgPmyycgYS669biMnp9azclGDA"
+  }
+}
