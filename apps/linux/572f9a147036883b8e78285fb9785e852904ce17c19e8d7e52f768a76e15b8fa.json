@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "platform": "linux",
+  "kind": "linux",
+  "manifestSha256": "572f9a147036883b8e78285fb9785e852904ce17c19e8d7e52f768a76e15b8fa",
+  "commit": "3206e2f575275e77b5c0e5cc04b7fdd7ad5f34ff",
+  "repo": "Frozen-Software-LLC/ticketmane",
+  "ref": "refs/heads/main",
+  "runId": "51762935273",
+  "runAttempt": "1",
+  "tag": "linux-v0.1.207-3206e2f",
+  "version": "0.1.207",
+  "buildNumber": null,
+  "sourceCommit": "3206e2f575275e77b5c0e5cc04b7fdd7ad5f34ff",
+  "createdAt": "2026-12-25T09:31:17.936Z",
+  "artifacts": {
+    "LobsterMane-0.1.207-linux-x86_64.rpm": {
+      "sha256": "47c1e88bd3fde0bc3a885e9fcdecb6b40834bad6d875a6f99edc6955c45f4a2f",
+      "bytes": 122872092
+    }
+  },
+  "manifest": "ewogICJ2IjogMSwKICAicGxhdGZvcm0iOiAibGludXgiLAogICJraW5kIjogImxvYnN0ZXJtYW5lLWxpbnV4LXJlbGVhc2UiLAogICJyZXBvIjogIkZyb3plbi1Tb2Z0d2FyZS1MTEMvdGlja2V0bWFuZSIsCiAgInJlZiI6ICJyZWZzL2hlYWRzL21haW4iLAogICJjb21taXQiOiAiMzIwNmUyZjU3NTI3NWU3N2I1YzBlNWNjMDRiN2ZkZDdhZDVmMzRmZiIsCiAgImNyZWF0ZWRBdCI6ICIyMDI2LTEyLTI1VDA5OjMxOjE3LjkzNloiLAogICJ3b3JrZmxvdyI6IHsKICAgICJwYXRoIjogIi5naXRodWIvd29ya2Zsb3dzL2Rlc2t0b3AtbGludXgtcmVsZWFzZS55bWwiLAogICAgInJ1bklkIjogIjUxNzYyOTM1MjczIiwKICAgICJydW5BdHRlbXB0IjogIjEiLAogICAgImV2ZW50IjogInB1c2giCiAgfSwKICAidGFnIjogImxpbnV4LXYwLjEuMjA3LTMyMDZlMmYiLAogICJhcHAiOiB7CiAgICAibmFtZSI6ICJMb2JzdGVyTWFuZSBmb3IgTGludXgiLAogICAgImJ1bmRsZUlkIjogImNvbS5jYXJjcmFmdHoubG9ic3Rlcm1hbmUuZGVza3RvcCIsCiAgICAidmVyc2lvbiI6ICIwLjEuMjA3IiwKICAgICJidWlsZE51bWJlciI6IG51bGwKICB9LAogICJzb3VyY2UiOiB7CiAgICAiY29tbWl0IjogIjMyMDZlMmY1NzUyNzVlNzdiNWMwZTVjYzA0YjdmZGQ3YWQ1ZjM0ZmYiLAogICAgIm9uTWFpbiI6IHRydWUsCiAgICAiYnVpbGRlciI6ICJnaXRodWItYWN0aW9ucyIsCiAgICAiYnVpbGRlclJlZiI6ICJhY3Rpb25zLXJ1bjo1MTc2MjkzNTI3MyIsCiAgICAiZmluZ2VycHJpbnQiOiBudWxsCiAgfSwKICAic2lnbmluZyI6IHsKICAgICJkaXN0cmlidXRpb24iOiAidW5zaWduZWQiLAogICAgIm5vdGFyaXplZCI6IGZhbHNlCiAgfSwKICAiYXJ0aWZhY3RzIjogewogICAgIkxvYnN0ZXJNYW5lLTAuMS4yMDctbGludXgteDg2XzY0LnJwbSI6IHsKICAgICAgInNoYTI1NiI6ICI0N2MxZTg4YmQzZmRlMGJjM2E4ODVlOWZjZGVjYjZiNDA4MzRiYWQ2ZDg3NWE2Zjk5ZWRjNjk1NWM0NWY0YTJmIiwKICAgICAgImJ5dGVzIjogMTIyODcyMDkyCiAgICB9CiAgfSwKICAiY29udGVudHMiOiB7fQp9Cg==",
+  "signature": {
+    "v": 1,
+    "manifestSha256": "572f9a147036883b8e78285fb9785e852904ce17c19e8d7e52f768a76e15b8fa",
+    "keyId": "3da5 e028 b42e e390",
+    "sig": "AuQ5A40_NuT_OlRNDsz6dA46-t1LDHrnD0RBf8hhoZS0bKxYMqngllJJirVlkQIzgQnXXu7QLUP8t6wCcxJaCA"
+  }
+}
